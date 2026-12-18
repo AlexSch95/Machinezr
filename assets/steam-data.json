@@ -1,0 +1,5 @@
+{
+  "status": "no-config",
+  "message": "Keine STEAM_API_KEY gesetzt. Setze sie als Env-Variable in Netlify, dann neu deployen.",
+  "generatedAt": "2026-12-18T15:52:46.796Z"
+}

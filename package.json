@@ -1,0 +1,12 @@
+{
+  "name": "machinezr",
+  "version": "2.0.0",
+  "private": true,
+  "description": "machinezr — Steam-Profil-Homepage (statisch, Daten via Build-Skript)",
+  "scripts": {
+    "build": "node scripts/build-steam-data.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

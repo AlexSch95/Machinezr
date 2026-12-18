@@ -1,5 +1,14 @@
 [build]
+  command = "node scripts/build-steam-data.js"
   publish = "."
 
-# Keine Build-Konfiguration nötig — reines Static-HTML
-# Netlify served direkt index.html aus dem Root
+# ── Umgebung ───────────────────────────────────────────────
+# ACHTUNG: Den Key bitte NICHT hier eintragen (wäre öffentlich im Repo)!
+# → In Netlify unter Site settings → Environment variables setzen:
+#   STEAM_API_KEY = dein-apis-key
+# Weitere Optionale Vars (nicht nötig):
+#   STEAM_VANITY  = Machinezrr   (falls du andere SteamID anzeigen willst)
+#   STEAM_GAME_LIMIT = 60         (wie viele Spiele für die 100%-Suche prüfen)
+
+[build.environment]
+  # Hier bewusst leer — Key kommt aus den Netlify Env Vars.
