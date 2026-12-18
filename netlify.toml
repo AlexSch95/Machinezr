@@ -11,4 +11,8 @@
 #   STEAM_GAME_LIMIT = 60         (wie viele Spiele für die 100%-Suche prüfen)
 
 [build.environment]
-  # Hier bewusst leer — Key kommt aus den Netlify Env Vars.
+  # Secret-Scan: STEAM_VANITY ist nur die öffentliche Steam-Vanity-URL,
+  # kein Secret — daher für den Netlify-Secret-Scan als "omit key" markieren,
+  # sonst schlägt der Build fehl (findet den Wert im Code).
+  SECRETS_SCAN_OMIT_KEYS = "STEAM_VANITY"
+  # Der richtige Key STEAM_API_KEY kommt aus den Netlify Env Vars — NICHT hier.
